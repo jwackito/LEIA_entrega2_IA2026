@@ -1,8 +1,8 @@
 # Entrega 2 — Agente de inscripciones
 
 **Materia:** LEIA — IA 2026
-**Modalidad:** individual
-**Plazo:** jueves 10 de diciembre de 2026, 23:59 (hora Argentina)
+**Modalidad:** individual, opcional para subir la nota de promoción.
+**Plazo:** Febrero 15, 23:59 (hora Argentina)
 **Entrega:** un Pull Request al repositorio del curso con `entregas/<tu-carpeta>/agent.py`.
 
 ## 1. Contexto y objetivo
